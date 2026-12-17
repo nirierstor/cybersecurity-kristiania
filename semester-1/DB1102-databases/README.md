@@ -12,14 +12,6 @@ Assignments are graded with either A-F or Pass/Fail.
 
   **Grade:** Pass
 
-- [Assingment 2](assignments/assignment-2/): Coming soon.
-
-  **Grade:** Pending
- 
-- [Assingment 3](assignments/assignment-3/): Coming soon.
-
-  **Grade:** Pending
-
 ## Notes
 
 Coming soon.
