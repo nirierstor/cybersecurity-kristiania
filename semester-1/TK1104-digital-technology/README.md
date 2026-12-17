@@ -28,4 +28,14 @@ Assignments are graded either A-F or Pass/Fail.
  
 ## Notes
 
-Coming soon
+## Exam
+
+- Final exam: Multiple choice exam with 89 questions in person, covering the whole
+  course: number systems, text and multimedia representation, how the machine
+  computes, operating systems, the Internet and the five-layer model, and the
+  application, transport, network and link layers (DNS, HTTP, SMTP, TCP/UDP,
+  IP addressing and subnetting, routing, ARP, Ethernet and Wi-Fi). A score of
+  at least 54.09 % was required to pass, and all three assignments had to be
+  approved to sit the exam. No files published.
+
+  **Grade:** Pass
