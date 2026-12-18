@@ -1,6 +1,7 @@
 # Semester 2 (Spring 2027)
 
-From semester 2 onwards, all work is written in English.
+From semester 2 onwards, all work is written in English. The exception is group work where the
+group chooses to write in Norwegian.
 
 ## Courses
 

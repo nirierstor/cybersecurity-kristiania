@@ -1,7 +1,8 @@
 # Semester 1 (Autumn 2026)
 
 In semester 1, some of the work is written in Norwegian.
-From semester 2 onwards, everything is written in English.
+From semester 2 onwards, everything is written in English. The exception is group work where the
+group chooses to write in Norwegian.
 
 ## Courses
 
