@@ -4,7 +4,7 @@ Ethics, social responsibility and sustainability in technology and business.
 
 ## Assignments
 
-Assignments are graded either A-F or Pass/Fail.
+Assignments are graded A-F.
 
 Coming soon.
 

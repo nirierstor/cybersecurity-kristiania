@@ -4,7 +4,7 @@ Introduction to information security.
 
 ## Assignments
 
-Assignments are graded either A-F or Pass/Fail.
+Assignments are graded A-F.
 
 Coming soon.
 
