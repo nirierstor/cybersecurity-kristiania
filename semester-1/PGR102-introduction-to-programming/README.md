@@ -49,6 +49,9 @@ Assignments are graded either A-F or Pass/Fail.
 
   **Grade:** Pending
 
-## Notes
+## What I learned
 
-Coming soon.
+- Break a problem into small steps and turn it into working JavaScript.
+- Use core building blocks such as variables, conditions, loops, functions, arrays and objects with confidence.
+- Make web pages interactive through the DOM and events.
+- Read and debug code by hand, without relying on running it.

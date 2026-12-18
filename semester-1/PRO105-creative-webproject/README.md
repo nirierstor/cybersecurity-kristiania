@@ -40,6 +40,9 @@ Assignments are graded either A-F or Pass/Fail.
 
   **Grade:** Pending
 
-## Notes
+## What I learned
 
-Coming soon.
+- Build and structure websites with semantic HTML and CSS, using Flexbox and positioning.
+- Create animations and interaction with pure CSS (`@keyframes`, transitions, custom properties).
+- Plan before coding with sketches and storyboards.
+- Work in a team with shared code, and handle merging and broken file paths.

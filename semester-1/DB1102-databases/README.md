@@ -30,6 +30,10 @@ Assignments are graded either A-F or Pass/Fail.
 
   **Grade:** Pending
 
-## Notes
+## What I learned
 
-Coming soon.
+- Design a relational database from scratch: ER modelling, keys, and resolving many-to-many
+  relationships with junction tables.
+- Write SQL to create, fill and query a database, including joins, grouping, aggregates and subqueries.
+- Normalize tables to 3NF and explain why, using functional dependencies.
+- Understand how applications talk to databases, which is the basis for spotting risks like SQL injection.

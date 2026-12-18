@@ -38,6 +38,11 @@ Assignments are graded either A-F or Pass/Fail.
 
   **Grade:** Pass
 
-## Notes
+## What I learned
 
-Coming soon.
+- Understand how data is represented and how a computer works at a low level (binary, hex,
+  two's complement).
+- Explain how the Internet works layer by layer, from DNS and HTTP down to Ethernet and Wi-Fi.
+- Capture and analyse real network traffic in Wireshark, including TCP handshakes and SMTP and FTP sessions.
+- See in practice why plaintext protocols like FTP and SMTP are a security risk, since everything is
+  visible in the capture.
