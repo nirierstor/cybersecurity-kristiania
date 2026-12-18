@@ -38,7 +38,7 @@ Assignments are graded either A-F or Pass/Fail.
   - **Constraints:** No JavaScript, no frameworks, and only an approved list of HTML tags and CSS properties.
     Use of AI is documented in comments in the code.
 
-  **Grade:** Pending
+  **Grade:** Pass
 
 ## What I learned
 
