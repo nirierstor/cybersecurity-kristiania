@@ -12,6 +12,8 @@ Assignments are graded with either A-F or Pass/Fail.
 
   **Grade:** Pass
 
+## Exam 
+
   **Final Exam:** Individual portfolio exam built on the same game-themed
   case (WoW Forever). Delivered as four videos, SQL files and a PDF case description:
   1. **ER model:** modelled the database in diagrams.net with crow's foot notation,
