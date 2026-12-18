@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Side2</title>
+    <link rel="stylesheet" href="side2.css">
+</head>
+<body>
+    <main>
+
+        <!-- HOVEDSCENE: Bakgrunn, politimann og dialog -->
+    <div class="sceneBeholder">
+        <div class="åstedScene">
+
+        <!-- Bakgrunnsbilde av åstedet -->
+            <img class="bakgrunn" src="images/Side-2-Astedet/MUNCH_MUSEET_i_gyllene_galleri.webp" alt="astedet">
+        <!-- Politimannen som undersøker åstedet -->
+            <img class="politimann" src="images/Politimann/Fundersam_polisdetektiv_i_tankar-4.webp" alt="politimann">
+        <!-- Snakkeboble til politimannen -->
+            <img class="snakkeboble" src="images/Politimann/Kramfargad-pratbubbla-med-skuggor.webp" alt="snakkeboble">
+        
+        <!-- Første dialog fra politimannen -->
+        <div class="politiTekst1">
+            <span>Hmm ... et maleri av denne verdien</span>
+            <span>forsvinner ikke uten videre.</span>
+            <span>Noen må ha planlagt dette nøye.</span>
+            <span>Spørsmålet er hvem som hadde tilgang</span> 
+            <span>til museet den natten ...</span>
+        </div>
+        
+        <!-- Andre dialog med instruksjoner til spillere -->
+        <div class="politiTekst2">
+            <span>Gjerningspersonen har neppe forlatt</span>
+            <span>stedet uten å etterlate seg spor.</span>
+            <span>Klikk på gjenstandene i rommet</span>
+            <span>for å undersøke spor. Kanskje finner</span>
+            <span>vi noe som avslører hvem som står bak ...</span>
+        </div>
+        
+        <!-- Navigasjon mellom spillets sider -->
+        <nav>
+            <a href="side1.html">Tilbake til utsiden</a>
+            <a href="side3.html">Gå til etterforskningstavle</a>
+        </nav>
+
+        </div>
+    </div>
+
+<!-- KI - OVERVÅKNINGSKAMERA -->
+
+<!-- Skjult checkbox brukes til å åpne og lukke popupen -->
+<input type="checkbox" id="kameraPopup" hidden>
+
+<!-- Klikkbart kamera koblet til checkboxen -->
+<label for="kameraPopup">
+    <img class="overvåkingskamera"
+         src="images/Side-2-Astedet/Tecknad_overvakningskamera_i_narbild-1.webp"
+         alt="Overvåkingskamera">
+</label>
+
+
+<!-- KI - OVERVÅKNINGSKAMERA POPUP -->
+
+<!-- Popup med nattkamerabilde og skannelinjer -->
+<div class="popup">
+
+<!-- Lukkeknapp som endrer checkboxens tilstand -->
+    <label for="kameraPopup" class="lukkPopup">×</label>
+
+    <div class="kameraBilde">
+        <img class="nattkamera"
+             src="images/Side-2-Astedet/Nattkamera_pa_Munchmuseet.webp"
+             alt="Nattkamera">
+
+<!-- Gjennomsiktig bilde med grønne skannelinjer -->
+        <img class="skannelinjer"
+             src="images/Side-2-Astedet/Neongrona_skanningslinjer_over_transparent_bakgrund.webp"
+             alt="Skannelinjer">
+
+    </div>
+</div>
+
+<!-- KORTLESER: Gjenbrukt KI-kode med egne tilpasninger -->
+<!-- Samme checkbox-metode som overvåkingskameraet -->
+<input type="checkbox" id="kortleserPopup" hidden>
+
+<label for="kortleserPopup">
+    <img class="kortleser"
+         src="images/Side-2-Astedet/Glodande-RFID-kortlesare-2.webp"
+         alt="Kortleser">
+</label>
+
+<!-- Popup som viser adgangsloggen -->
+<div class="popupKortleser">
+    <label for="kortleserPopup" class="lukkKortleserPopup">×</label>
+
+    <div class="kortleserAdgang">
+        <img class="kontrollBilde"
+             src="images/Side-2-Astedet/MUNCH_Museets_atkomstkontroll_i_neon.webp"
+             alt="Adgangslogg">
+    </div>
+</div>
+
+<!-- FOTSPOR: Egen checkbox basert på samme metode -->
+<input type="checkbox" id="fotsporPopup" hidden>
+
+<!-- Klikkbare fotspor på åstedet -->
+<label for="fotsporPopup">
+    <img class="fotspor" 
+         src="images/Side-2-Astedet/Illustrerade_stovelavtryck_i_diagonal_rad-3.webp" 
+         alt="fotspor">
+</label>
+
+<!-- Popup som viser nærbilde av fotsporet -->
+<div class="popup2">
+    <label for="fotsporPopup" class="lukkPopup2">×</label>
+
+    <div class="fotsporBilde">
+    <img class="størrelse45" 
+    src="images/Side-2-Astedet/Neongront_stovelavtryck_med_45.webp" 
+    alt="størrelse45">
+
+    </div>
+</div>
+
+<!-- TAVLERAMME: Klikkbar ledetråd -->
+<input type="checkbox" id="tavlerammePopup" hidden>
+
+<label for="tavlerammePopup">
+    <img class="tavleramme" 
+         src="images/Side-2-Astedet/Utsmyckad_gyllene_barockram_(kopia).webp" 
+         alt="tavleramme">
+</label>
+
+<!-- Popup med nærbilde av rammen og en stoffbit -->
+<div class="popup3">
+    <label for="tavlerammePopup" class="lukkPopup3">×</label>
+
+    <div class="tavleramme2">
+
+<!-- Bilde av stoffbiten som sitter fast i rammen --> 
+<img class="tavlerammeLedetråd"
+src="images/Side-2-Astedet/Forgylld-barockram-med-fransigt-marinblatt-tyg.webp"
+alt="tavlerammeLedetråd">
+
+<!-- Snakkeboble som forklarer ledetråden -->    
+    <img class="snakkeboble2"
+    src="images/Politimann/Kramfargad-pratbubbla-med-skuggor.webp"
+    alt="snakkebobleLedetråd">
+
+<!-- Dialog om den mørkeblå stoffbiten -->
+        <div class="stoffbitLedetråd">
+            <span>Vent litt ... Hva er dette?</span>
+            <span>Et stykke mørkeblått stoff har satt seg fast i rammen.</span>
+            <span>Kan gjerningspersonen ha revet det av seg under tyveriet?</span>
+            <span>Dette må vi undersøke nærmere ...</span>
+        </div>
+
+    </div>
+</div>
+
+    </main>
+</body>
+
+</html>

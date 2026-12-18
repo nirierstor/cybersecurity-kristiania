@@ -1,0 +1,248 @@
+/* ===== SIDE 1: UTENFOR MUNCH-MUSEET ===== */
+
+/* Fjerner standardmargen og hindrer scrollbar */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Scenen fyller hele skjermen. Alle lagene plasseres ut fra denne boksen */
+.scene {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #2f74d8; /* Samme blåfarge som himmelen, synes hvis bildet er lavere enn skjermen */
+}
+
+/* ----- Lag 1: bakgrunn ----- */
+
+/* Bakgrunnen står nederst og fyller bredden. Høyden følger bildet, så det ikke blir strukket */
+.background {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+}
+
+/* ----- Lag 2: skyer og måker ----- */
+
+/* Felles for begge skyene: størrelse */
+.cloud {
+  position: absolute;
+  width: 18%;
+}
+
+/* Plassering av skyen til venstre */
+.cloudLeft {
+  top: 8%;
+  left: 5%;
+}
+
+/* Plassering av skyen til høyre */
+.cloudRight {
+  top: 14%;
+  left: 70%;
+}
+
+/* Måkebildene. Hvert bilde flyr bortover skjermen (fly) og blinker av og på (flap) samtidig.
+   To animasjoner på samme element, skilt med komma: første verdi gjelder fly, andre gjelder flap */
+.seagull {
+  position: absolute;
+  top: 12%;
+  left: -10%; /* starter utenfor skjermen til venstre */
+  width: 6%;
+  animation-name: fly, flap;
+  animation-duration: 20s, 0.6s;
+  animation-timing-function: linear, linear;
+  animation-iteration-count: infinite, infinite;
+}
+
+/* Vingebilde 2: samme flytur, men vingeslaget er forskjøvet en halv runde, så bare ett bilde vises om gangen */
+.seagullTwo {
+  animation-delay:
+    0s,
+    -0.3s;
+}
+
+/* Flyr fra venstre til høyre og svever litt opp på midten */
+@keyframes fly {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+  50% {
+    transform: translateX(60vw) translateY(-3vh);
+  }
+  100% {
+    transform: translateX(120vw) translateY(0);
+  }
+}
+
+/* Vingeslag: synlig første halvdel, usynlig andre halvdel */
+@keyframes flap {
+  0% {
+    opacity: 1;
+  }
+  49% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ----- Lag 3: flagg og museum ----- */
+
+/* Flagget står på taket av podiet til venstre. Det ligger bak museet i HTML-en, så foten av stangen skjules bak takkanten.
+   Mål i vw, som museet, så flagget følger med når bakgrunnen skalerer */
+.flag {
+  position: absolute;
+  width: 6vw;
+  left: 27.3%;
+  bottom: 24.2vw;
+}
+
+/* Alle fire flaggbildene: samme størrelse og samme blinke-animasjon */
+.flagFrame {
+  display: block;
+  width: 100%;
+  animation-name: wave;
+  animation-duration: 1.2s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* Bilde 2–4 legges oppå bilde 1. Bilde 1 blir liggende vanlig og gir boksen høyde */
+.flagFrameTwo,
+.flagFrameThree,
+.flagFrameFour {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Hvert bilde er forskjøvet en kvart runde (0,3 s), så de vises etter tur: 1, 2, 3, 4 */
+.flagFrameTwo {
+  animation-delay: -0.9s;
+}
+
+.flagFrameThree {
+  animation-delay: -0.6s;
+}
+
+.flagFrameFour {
+  animation-delay: -0.3s;
+}
+
+/* Synlig den første fjerdedelen av runden, usynlig resten */
+@keyframes wave {
+  0% {
+    opacity: 1;
+  }
+  24% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* .museumArea har ingen egen regel og ingen position. Den er bare forelder:
+   barna plasseres ut fra .scene, og når musen er over museet, er den også over .museumArea */
+
+/* Museet står på piren i bakgrunnen. Mål i vw fordi bakgrunnen skalerer etter bredden */
+.museum {
+  position: absolute;
+  left: 25%;
+  bottom: 15.9vw;
+  width: 46vw;
+}
+
+/* ----- Lag 4: betjenten og meldingen ----- */
+
+/* Betjenten står nede til venstre. Starter utenfor skjermen til venstre */
+.policeOfficer {
+  position: absolute;
+  left: 2vw;
+  bottom: 0;
+  width: 20vw;
+  transform: translateX(-25vw);
+  transition-property: transform;
+  transition-duration: 0.8s;
+  transition-timing-function: ease-out;
+}
+
+/* Bildet av betjenten fyller boksen sin */
+.officerImage {
+  display: block;
+  width: 100%;
+}
+
+/* Meldingen øverst på skjermen. Starter skjult over skjermkanten */
+.messageBox {
+  position: absolute;
+  top: 3%;
+  left: 20%;
+  width: 60%;
+  margin: 0;
+  padding: 1vw 2vw;
+  box-sizing: border-box; /* padding regnes inn i bredden, så boksen blir 60 % og ikke bredere */
+  background-color: #fffaf0;
+  border: 3px solid #1b1b1b;
+  border-radius: 1vw;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.5vw;
+  text-align: center;
+  transform: translateY(-200%);
+  transition-property: transform;
+  transition-duration: 0.5s;
+  transition-timing-function: ease-out;
+}
+
+/* Når musen er over museet, glir betjenten inn fra venstre */
+.museumArea:hover .policeOfficer {
+  transform: translateX(0);
+}
+
+/* ... og meldingen glir ned etter at betjenten har stoppet */
+.museumArea:hover .messageBox {
+  transform: translateY(0);
+  transition-delay: 0.8s;
+}
+
+nav {
+  position: absolute;
+  right: 5%;
+  bottom: 5%;
+  left: 5%;
+  display: flex;
+  justify-content: flex-end;
+  z-index: 10; /* Gjør at knappene ligger på toppen */
+}
+
+nav a {
+  padding: 12px 20px;
+  color: white;
+  background-color: #4b7588;
+  border: 2px solid white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition-duration: 0.4s;
+}
+
+nav a:hover,
+nav a:focus {
+  transform: scale(1.2);
+  background-color: white;
+  color: #4b7588;
+  border: 2px solid #4b7588;
+}

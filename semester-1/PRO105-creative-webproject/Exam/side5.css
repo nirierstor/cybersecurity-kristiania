@@ -1,0 +1,298 @@
+/* ===== SIDE 5 - SAKEN ER LØST ===== */
+
+/* GENERELLE INSTILLINGER */
+
+body {
+    margin: 0;
+    overflow: hidden;
+}
+
+/* SCENEN */
+
+.scene {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* BAKGRUNN */
+
+.bakgrunn {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* KNAPPER OG NAVIGASJON */
+
+nav {
+    position: absolute;
+    right: 5%;
+    bottom: 5%;
+    left: 5%;
+    display: flex;
+    justify-content: flex-end;
+    z-index: 10;
+    animation: vises 0.6s ease-out 9s both;
+}
+
+nav a {
+    padding: 12px 20px;
+    color: white;
+    background-color: #4b7588;
+    border: 2px solid white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    transition-duration: 0.4s;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    transform: scale(1.2);
+    background-color: white;
+    color: #4b7588;
+    border: 2px solid #4b7588;
+}
+
+/* MALERIET */
+
+.maleriPlass {
+    position: absolute;
+    left: 42.5%;
+    top: 18%;
+    height: 32%;
+    aspect-ratio: 1312 / 1199; /* Samme forhold som rammebildet */
+    z-index: 2;
+}
+
+.maleri {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+/* Merke der maleriet skal være */
+.merke {
+    position: absolute;
+    left: 13%;
+    top: 10%;
+    width: 75%;
+    height: 75%;
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 0.5vh;
+    box-shadow: 0 0 0.5vh 0.2vh rgba(0, 0, 0, 0.2);
+}
+
+/* Skrik plasseres inni rammen */
+.skrik {
+    position: absolute;
+    left: 23%;
+    top: 18.5%;
+    width: 54%;
+    height: 60%;
+    object-fit: cover;
+}
+
+.ramme {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+/* SKILTET */
+
+.skilt {
+    position: absolute;
+    top: 101%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    padding: 0.6vh 1.2vh;
+    background: rgb(83, 51, 32);
+    color: white;
+    border: 0.4vh solid gold;
+    border-radius: 0.6vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.4vh;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* POLITIMANNEN */
+
+.politimann {
+    position: absolute;
+    height: 75%;
+    left: 37.5%;
+    bottom: 2%;
+    z-index: 3;
+}
+
+/* ANIMASJONER */
+
+/* 1. Politimannen går inn med bildet, og forsvinner når han skal henge det opp */
+.baerer {
+    animation: gåInn 3s ease-out both,
+               forsvinn 0.4s ease-in 3s forwards;
+}
+
+/* 2. Politimannen henger opp bildet */
+.henger {
+    animation: vises 0.4s ease-out 3s both,
+               løft 1s ease-in-out 3.4s forwards,
+               forsvinn 0.5s ease-in 4.6s forwards;
+}
+
+/* Maleriet dukker opp på veggen */
+.maleri {
+    animation: vises 0.6s ease-out 4.6s both;
+}
+
+/* Politimannen tar et steg til siden og snur seg mot brukeren */
+.glad {
+    left: 60%;
+    animation: stegTilSide 0.8s ease-out 5s both;
+}
+
+@keyframes gåInn {
+    from { transform: translateX(80vw); }
+    to   { transform: translateX(0); }
+}
+
+@keyframes vises {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes forsvinn {
+    from { opacity: 1; }
+    to   { opacity: 0; }
+}
+
+@keyframes løft {
+    from { transform: translateY(0); }
+    to   { transform: translateY(-15px); }
+}
+
+@keyframes stegTilSide {
+    from { opacity: 0; transform: translateX(-30%); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+/* SNAKKEBOBLE */
+
+.snakkeboble {
+    position: absolute;
+    width: 22%;
+    left: 72%;
+    top: 6%;
+    z-index: 5; /* Over konfettien */
+    animation: vises 0.5s ease-out 5.8s both;
+}
+
+.politiTekst {
+    position: absolute;
+    width: 10%;
+    left: 78%;
+    top: 10.5%;
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.5vw;
+    font-weight: bold;
+    z-index: 6; /* Over boblen */
+}
+
+/* KI ! - Skrive-effekten er samme teknikk som på side 2 */
+.politiTekst span {
+    display: block;
+    width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: skrivTekst 1s steps(15, end) forwards;
+}
+
+.politiTekst span:nth-child(1) { animation-delay: 6.3s; }
+.politiTekst span:nth-child(2) { animation-delay: 7.3s; }
+
+@keyframes skrivTekst {
+    from { width: 0; }
+    to   { width: 100%; }
+}
+
+/* Konfetti */
+.konfetti {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 2; 
+}
+
+.konfetti span {
+    position: absolute;
+    top: -5%;
+    width: 0.8vh;
+    height: 2.4vh;
+    border-radius: 0.3vh;
+    animation-name: fall;
+    animation-timing-function: ease-in;
+    animation-fill-mode: both;
+}
+
+/* Konfettifarger */
+.oransje {background: orange}
+.blå {background: blue}
+.grønn {background: green}
+.gul {background: yellow}
+.rød {background: red}
+.lilla {background: purple}
+
+
+/* KI ! - Hjalp med å generere forskjellige verdier for å spare tid */
+/* Hver konfettibit: plass (left), hvor på gulvet den lander (--landing),
+   hvor mye den snurrer (--snurr), når den starter og hvor fort den faller */
+.konfetti span:nth-child(1) { left: 89.8%; --landing: 77%; --snurr: -440deg; animation-delay: 5.8s; animation-duration: 3.0s; }
+.konfetti span:nth-child(2) { left: 24.3%; --landing: 89%; --snurr: 460deg; animation-delay: 5.9s; animation-duration: 2.9s; }
+.konfetti span:nth-child(3) { left: 38.4%; --landing: 78%; --snurr: -820deg; animation-delay: 6.4s; animation-duration: 2.7s; }
+.konfetti span:nth-child(4) { left: 13.0%; --landing: 74%; --snurr: -640deg; animation-delay: 6.1s; animation-duration: 3.4s; }
+.konfetti span:nth-child(5) { left: 54.4%; --landing: 79%; --snurr: -460deg; animation-delay: 6.3s; animation-duration: 3.2s; }
+.konfetti span:nth-child(6) { left: 95.2%; --landing: 80%; --snurr: 440deg; animation-delay: 6.4s; animation-duration: 2.2s; }
+.konfetti span:nth-child(7) { left: 58.4%; --landing: 76%; --snurr: -620deg; animation-delay: 5.7s; animation-duration: 2.5s; }
+.konfetti span:nth-child(8) { left: 62.4%; --landing: 85%; --snurr: 470deg; animation-delay: 6.3s; animation-duration: 2.7s; }
+.konfetti span:nth-child(9) { left: 4.9%; --landing: 86%; --snurr: -820deg; animation-delay: 5.9s; animation-duration: 2.4s; }
+.konfetti span:nth-child(10) { left: 28.5%; --landing: 80%; --snurr: 800deg; animation-delay: 5.9s; animation-duration: 3.0s; }
+.konfetti span:nth-child(11) { left: 31.7%; --landing: 89%; --snurr: 820deg; animation-delay: 6.7s; animation-duration: 2.7s; }
+.konfetti span:nth-child(12) { left: 42.0%; --landing: 90%; --snurr: 430deg; animation-delay: 7.3s; animation-duration: 2.5s; }
+.konfetti span:nth-child(13) { left: 21.2%; --landing: 93%; --snurr: -620deg; animation-delay: 6.5s; animation-duration: 2.8s; }
+.konfetti span:nth-child(14) { left: 49.7%; --landing: 89%; --snurr: 440deg; animation-delay: 6.6s; animation-duration: 3.2s; }
+.konfetti span:nth-child(15) { left: 87.4%; --landing: 80%; --snurr: 620deg; animation-delay: 6.9s; animation-duration: 2.3s; }
+.konfetti span:nth-child(16) { left: 84.3%; --landing: 75%; --snurr: -640deg; animation-delay: 5.7s; animation-duration: 2.5s; }
+.konfetti span:nth-child(17) { left: 17.7%; --landing: 78%; --snurr: 450deg; animation-delay: 7.2s; animation-duration: 3.4s; }
+.konfetti span:nth-child(18) { left: 72.2%; --landing: 74%; --snurr: 790deg; animation-delay: 6.5s; animation-duration: 2.6s; }
+.konfetti span:nth-child(19) { left: 78.7%; --landing: 93%; --snurr: -470deg; animation-delay: 6.7s; animation-duration: 2.8s; }
+.konfetti span:nth-child(20) { left: 76.0%; --landing: 76%; --snurr: -640deg; animation-delay: 5.7s; animation-duration: 2.9s; }
+.konfetti span:nth-child(21) { left: 64.0%; --landing: 84%; --snurr: 800deg; animation-delay: 6.2s; animation-duration: 3.0s; }
+.konfetti span:nth-child(22) { left: 82.4%; --landing: 89%; --snurr: 610deg; animation-delay: 6.6s; animation-duration: 2.9s; }
+.konfetti span:nth-child(23) { left: 70.0%; --landing: 74%; --snurr: -610deg; animation-delay: 6.7s; animation-duration: 2.3s; }
+.konfetti span:nth-child(24) { left: 33.9%; --landing: 84%; --snurr: 640deg; animation-delay: 6.3s; animation-duration: 3.1s; }
+.konfetti span:nth-child(25) { left: 10.1%; --landing: 91%; --snurr: -620deg; animation-delay: 5.8s; animation-duration: 3.1s; }
+.konfetti span:nth-child(26) { left: 67.1%; --landing: 76%; --snurr: 650deg; animation-delay: 6.5s; animation-duration: 2.5s; }
+.konfetti span:nth-child(27) { left: 51.7%; --landing: 95%; --snurr: 650deg; animation-delay: 7.3s; animation-duration: 2.5s; }
+.konfetti span:nth-child(28) { left: 8.5%; --landing: 78%; --snurr: 630deg; animation-delay: 6.8s; animation-duration: 2.4s; }
+.konfetti span:nth-child(29) { left: 1.9%; --landing: 89%; --snurr: 640deg; animation-delay: 7.2s; animation-duration: 2.6s; }
+.konfetti span:nth-child(30) { left: 27.4%; --landing: 80%; --snurr: -440deg; animation-delay: 7.2s; animation-duration: 2.7s; }
+.konfetti span:nth-child(31) { left: 92.9%; --landing: 78%; --snurr: -460deg; animation-delay: 6.5s; animation-duration: 3.2s; }
+.konfetti span:nth-child(32) { left: 40.9%; --landing: 82%; --snurr: 790deg; animation-delay: 7.1s; animation-duration: 2.3s; }
+.konfetti span:nth-child(33) { left: 56.0%; --landing: 87%; --snurr: -640deg; animation-delay: 6.3s; animation-duration: 2.8s; }
+.konfetti span:nth-child(34) { left: 47.0%; --landing: 88%; --snurr: -790deg; animation-delay: 6.2s; animation-duration: 3.2s; }
+.konfetti span:nth-child(35) { left: 15.9%; --landing: 95%; --snurr: -830deg; animation-delay: 6.9s; animation-duration: 2.9s; }
+.konfetti span:nth-child(36) { left: 97.5%; --landing: 74%; --snurr: -790deg; animation-delay: 6.8s; animation-duration: 2.7s; }
+
+@keyframes fall {
+    from { top: -5%; transform: rotate(0deg); }
+    to   { top: var(--landing); transform: rotate(var(--snurr)); }
+}

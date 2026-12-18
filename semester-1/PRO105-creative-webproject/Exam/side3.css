@@ -1,0 +1,162 @@
+/* Jeg bruker widtg og height 100% for at bilde skal dekke hele siden. JEg bruker Overflow: hidden for å forhindre at jeg får scrollbar på siden min. Margin: 0; for at bildet skal ta plass på hele siden. */
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+main {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* vh betyr at den bruker hele høyden på skjermen */
+  background-image: url("images/Side-3-Etterforskningstavle/tomTavle.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat; /* Unngår at bakgrunnsbildet repterer*/
+}
+
+.overskrift {
+  position: absolute;
+  top: 10%;
+  left: 0;
+  width: 100%;
+  color: #222937;
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  z-index: 5; /* Jeg fikk KI til å forklare z-index og har brukt det for å bestemme hvor langt frem elementene skal plasseres på siden. */
+}
+
+/* PLASSERING OG ANIMASJON BILDE ELEMENTENE */
+
+.polaroid {
+  position: absolute;
+  width: 220px;
+  filter: drop-shadow(4px 6px 12px #000000);
+  transition-duration: 0.3s;
+  animation-name: svai;
+  animation-duration: 3s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+.polaroid:hover {
+  filter: drop-shadow(0 0 15px #f0ffff);
+  animation-play-state: paused;
+}
+
+/* Fikk hjelp av KI med animasjonen. Jeg startet med å få animasjonen til å rotere litt fra side til side. Jeg ba KI om hjelp til å finne ut hvordan jeg skal få det til å se ut som bildet er festet i toppen og ikke midt i bildet. Transelate Y flytter bildet 50% opp og ned slik at det ser ut som bildet roterer rundt toppen og ikke senter av bildet.*/
+
+@keyframes svai {
+  from {
+    transform: translateY(-50%) rotate(-2deg) translateY(50%);
+  }
+
+  to {
+    transform: translateY(-50%) rotate(2deg) translateY(50%);
+  }
+}
+
+/* De ulike bildene svinger i forskjellig takt. Brukte animation-delay med negativt tall for at animasjonen skulle spille fra siden lastet inn, men ha ulik startposisjon. */
+
+.skrik {
+  left: 10%;
+  top: 15%;
+  animation-delay: 0s;
+}
+
+.vakt {
+  left: 35%;
+  top: 28%;
+  animation-delay: -1.5s;
+}
+
+.vaktmester {
+  right: 30%;
+  bottom: 13%;
+  animation-delay: -0.5s;
+}
+
+.kunstforhandler {
+  right: 10%;
+  top: 10%;
+  animation-delay: -2s;
+}
+
+/* INFOBOKS */
+
+.info {
+  position: absolute;
+  z-index: 20;
+  width: 260px;
+  padding: 12px;
+  color: #222937;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff8e8;
+  border: 2px solid #f58a00;
+  border-radius: 8px;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+  transition-timing-function: ease;
+}
+
+.vaktmesterInfo {
+  right: 10%;
+  bottom: 15%;
+}
+
+.vaktInfo {
+  left: 32%;
+  bottom: 5%;
+}
+
+.forhandlerInfo {
+  right: 25%;
+  top: 15%;
+}
+
+.skrikInfo {
+  left: 6%;
+  top: 50%;
+  width: 400px;
+}
+
+.polaroid:hover + .info {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* NAVIGASJON */
+
+nav {
+  position: absolute;
+  right: 5%;
+  bottom: 5%;
+  left: 5%;
+  display: flex;
+  justify-content: space-between;
+  z-index: 10; /* Gjør at knappene ligger på toppen */
+}
+
+nav a {
+  padding: 12px 20px;
+  color: white;
+  background-color: #4b7588;
+  border: 2px solid white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition-duration: 0.4s;
+}
+
+nav a:hover,
+nav a:focus {
+  transform: scale(1.2);
+  background-color: white;
+  color: #4b7588;
+  border: 2px solid #4b7588;
+}

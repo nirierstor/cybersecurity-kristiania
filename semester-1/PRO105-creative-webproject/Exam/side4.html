@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Side 4</title>
+    <link rel="stylesheet" href="side4.css" />
+  </head>
+
+  <body>
+    <div class="oppstilling">
+      <input class="personValg" type="radio" name="mistenkt" id="valgGunnar" />
+      <input class="personValg" type="radio" name="mistenkt" id="valgNina" />
+      <input class="personValg" type="radio" name="mistenkt" id="valgBorre" />
+
+      <img
+        class="romBilde"
+        src="images/Side-4-Avhorsrummet/rom-apen.webp"
+        alt="Oppstillingsrom"
+      />
+
+      <img
+        class="etterforsker"
+        src="images/Side-4-Avhorsrummet/politiFunderer.webp"
+        alt="Etterforsker"
+      />
+
+      <div class="sikkerhetsvakt">
+        <label class="figur" for="valgNina">
+          <span class="gangBilder" aria-hidden="true"></span>
+
+          <img
+            class="stillBilde"
+            src="images/Side-4-Avhorsrummet/sikkerhetsvakt.webp"
+            alt="Sikkerhetsvakt"
+          />
+        </label>
+
+        <label class="navneskilt" for="valgNina"> Nina Nøkkelby </label>
+      </div>
+
+      <div class="vaktmester">
+        <label class="figur" for="valgBorre">
+          <span class="gangBilder" aria-hidden="true"></span>
+
+          <img
+            class="stillBilde"
+            src="images/Side-4-Avhorsrummet/vaktmester.webp"
+            alt="Vaktmester"
+          />
+        </label>
+
+        <label class="navneskilt" for="valgBorre"> Børre Berg </label>
+      </div>
+
+      <div class="kunsthandler">
+        <label class="figur" for="valgGunnar">
+          <span class="gangBilder" aria-hidden="true"></span>
+
+          <img
+            class="stillBilde"
+            src="images/Side-4-Avhorsrummet/kunstforhandler.webp"
+            alt="Kunstforhandler"
+          />
+        </label>
+
+        <label class="navneskilt" for="valgGunnar"> Gunnar Gullåsen </label>
+      </div>
+
+      <nav aria-label="Sidenavigasjon">
+        <a href="side3.html">Tilbake til etterforskningstavle</a>
+        <a class="bekreftKnapp" href="#bekreftelse">Bekreft valg</a>
+      </nav>
+
+      <section
+        class="bekreftelse"
+        id="bekreftelse"
+        tabindex="-1"
+        aria-label="Tilbakemelding på valget"
+      >
+        <div class="beskjedBoks">
+          <div class="utenValg">
+            <h2>Velg en mistenkt først</h2>
+            <p>Trykk på en person før du bekrefter.</p>
+            <a href="#valgGunnar">Tilbake til valget</a>
+          </div>
+
+          <div class="feilValg">
+            <h2>Ikke riktig person</h2>
+            <p>Se over sporene og prøv en annen mistenkt.</p>
+            <a href="#valgGunnar">Velg på nytt</a>
+          </div>
+
+          <div class="riktigValg">
+            <h2>Riktig! Du fant den skyldige.</h2>
+            <p>Børre Berg sto bak tyveriet.</p>
+            <a href="side5.html">Se avsløringen</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="snakkeboble">
+        <img
+          class="bobleBilde"
+          src="images/Politimann/Kramfargad-pratbubbla-med-skuggor.webp"
+          alt=""
+        />
+
+        <div class="bobleTekst">
+          <span>Alle tre mistenkte er på plass.</span>
+          <span>Tenk gjennom sporene du har funnet.</span>
+          <span>Hvem mener du tok maleriet?</span>
+          <span>Velg personen du mistenker,</span>
+          <span>og bekreft valget når du er klar.</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
