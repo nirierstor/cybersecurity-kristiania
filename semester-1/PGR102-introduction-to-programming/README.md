@@ -6,22 +6,24 @@ Introduction to programming fundamentals, with JavaScript in the browser.
 
 Assignments are graded either A-F or Pass/Fail.
 
-- [Assignment 1](assignments/assignment-1/pgr102h26-assignment/): Group assignment on JavaScript. The HTML, CSS and
-  images were provided, and we wrote the JavaScript that brings a small turn-based game to life, where three heroes 
-  fight a dragon.
-  - **Core game logic:** Click events on the heroes, damage calculation, and the dragon counter-attacking a random hero.
-  - **Techniques:** Functions, arrays of objects, `Math.random`and `Math.floor`, `if`/`else`, `alert`, and removing elements
-    from the page.
+- [Assignment 1](assignments/assignment-1/pgr102h26-assignment/): Group assignment on JavaScript. The HTML,
+  CSS and images were provided, and we wrote the JavaScript that brings a small turn-based game to life,
+  where three heroes fight a dragon.
+  - **Core game logic:** Click events on the heroes, damage calculation, and the dragon counter-attacking
+    a random hero.
+  - **Techniques:** Functions, arrays of objects, `Math.random` and `Math.floor`, `if`/`else`, `alert`,
+    and removing elements from the page.
   - **Win and lose conditions:** Detecting when all heroes are dead or the dragon is defeated.
-  - **Extra features:** Hero and dragon names and HP shown on the page, life bars that shrink as HP drops, and defeated heroes      removed from the page.
+  - **Extra features:** Hero and dragon names and HP shown on the page, life bars that shrink as HP
+    drops, and defeated heroes removed from the page.
 
   **Grade:** Pass
 
-  ## Exam
+## Exam
 
- - Final exam: 3-hour individual written exam in WISEflow. All code is written in a plain text
-   editor, with no IDE, console, browser or internet, so the code cannot be run or tested.
-   Only printed and handwritten notes are allowed.
+- **Final exam:** 3-hour individual written exam in WISEflow. All code is written in a plain text
+  editor, with no IDE, console, browser or internet, so the code cannot be run or tested. Only
+  printed and handwritten notes are allowed. No files published.
   - **Task types:** Reading code and predicting the output, finding and fixing errors in given code,
     and writing JavaScript for a provided HTML page from a written description.
   - **Syllabus:**
@@ -42,10 +44,10 @@ Assignments are graded either A-F or Pass/Fail.
     14. Random numbers with `Math.floor(Math.random())`
     15. Timers with `setInterval`, `clearInterval` and `setTimeout`
     16. CRUD with arrays of objects (create, read, update, delete)
-  - **Preparation:** Wrote an exam handbook with explained code for every topic, worked through
+  - **Preparation:** Wrote an exam handbook with explained code for every topic, and worked through
     practice exams and small coding drills by hand without running the code.
 
-  **Grade:**
+  **Grade:** Pending
 
 ## Notes
 
