@@ -7,4 +7,3 @@ at Kristiania University of Applied Sciences.
 
 - [Semester 1](semester-1/) (Autumn 2026)
 - [Semester 2](semester-2/) (Spring 2027)
-- [Semester 2](semester-2/) (Spring 2027)
