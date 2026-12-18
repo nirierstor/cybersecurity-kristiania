@@ -1,5 +1,7 @@
 # Semester 2 (Spring 2027)
 
+From semester 2 onwards, all work is written in English.
+
 ## Courses
 
 - [ESB1100 - Ethics, Social Responsibility and Sustainability](ESB1100-ethics-social-responsibility-and-sustainability/)
