@@ -5,7 +5,7 @@ at Kristiania University of Applied Sciences.
 
 ## Year 1 – IT foundation
 
-The first year is shared with the one-year IT programme (Årsstudium i IT) and covers general IT:
+The first year is shared with another IT programme and covers general IT:
 programming, databases, web development, networking and an introduction to information security.
 
 - [Semester 1](semester-1/) (Autumn 2026)
