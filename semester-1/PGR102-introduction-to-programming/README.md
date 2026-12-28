@@ -47,7 +47,7 @@ Assignments are graded either A-F or Pass/Fail.
   - **Preparation:** Wrote an exam handbook with explained code for every topic, and worked through
     practice exams and small coding drills by hand without running the code.
 
-  **Grade:** Pending
+  **Grade:** Pass
 
 ## What I learned
 
