@@ -28,7 +28,7 @@ Assignments are graded either A-F or Pass/Fail.
   - **Normalization:** Explained functional dependencies and determinants, and showed why the
     tables are in third normal form (3NF).
 
-  **Grade:** Pending
+  **Grade:** Pass
 
 ## What I learned
 
